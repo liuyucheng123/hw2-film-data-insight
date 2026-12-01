@@ -1,0 +1,1014 @@
+{
+  "overview": {
+    "total": 100,
+    "avg_score": 8.97,
+    "avg_duration": 128.81,
+    "year_min": 1939,
+    "year_max": 2020,
+    "category_count": 22,
+    "region_count": 36
+  },
+  "score_distribution": [
+    {
+      "bucket": "6 分以下",
+      "count": 0
+    },
+    {
+      "bucket": "6-7 分",
+      "count": 0
+    },
+    {
+      "bucket": "7-8 分",
+      "count": 0
+    },
+    {
+      "bucket": "8-9 分",
+      "count": 60
+    },
+    {
+      "bucket": "9-10 分",
+      "count": 40
+    }
+  ],
+  "category_stats": [
+    {
+      "name": "剧情",
+      "count": 68,
+      "avg_score": 8.98
+    },
+    {
+      "name": "爱情",
+      "count": 28,
+      "avg_score": 9.08
+    },
+    {
+      "name": "奇幻",
+      "count": 25,
+      "avg_score": 8.93
+    },
+    {
+      "name": "冒险",
+      "count": 24,
+      "avg_score": 8.93
+    },
+    {
+      "name": "喜剧",
+      "count": 18,
+      "avg_score": 8.97
+    },
+    {
+      "name": "动作",
+      "count": 17,
+      "avg_score": 8.95
+    },
+    {
+      "name": "动画",
+      "count": 16,
+      "avg_score": 8.91
+    },
+    {
+      "name": "犯罪",
+      "count": 14,
+      "avg_score": 8.98
+    },
+    {
+      "name": "家庭",
+      "count": 9,
+      "avg_score": 8.93
+    },
+    {
+      "name": "战争",
+      "count": 9,
+      "avg_score": 9.1
+    }
+  ],
+  "decade_stats": [
+    {
+      "decade": 1930,
+      "count": 1
+    },
+    {
+      "decade": 1940,
+      "count": 1
+    },
+    {
+      "decade": 1950,
+      "count": 3
+    },
+    {
+      "decade": 1960,
+      "count": 3
+    },
+    {
+      "decade": 1970,
+      "count": 1
+    },
+    {
+      "decade": 1980,
+      "count": 3
+    },
+    {
+      "decade": 1990,
+      "count": 19
+    },
+    {
+      "decade": 2000,
+      "count": 28
+    },
+    {
+      "decade": 2010,
+      "count": 36
+    },
+    {
+      "decade": 2020,
+      "count": 1
+    }
+  ],
+  "region_stats": [
+    {
+      "name": "美国",
+      "count": 29
+    },
+    {
+      "name": "日本",
+      "count": 10
+    },
+    {
+      "name": "中国香港",
+      "count": 8
+    },
+    {
+      "name": "韩国",
+      "count": 7
+    },
+    {
+      "name": "美国、英国",
+      "count": 7
+    },
+    {
+      "name": "中国香港、中国大陆",
+      "count": 3
+    },
+    {
+      "name": "法国",
+      "count": 2
+    },
+    {
+      "name": "意大利",
+      "count": 2
+    },
+    {
+      "name": "英国、美国",
+      "count": 2
+    },
+    {
+      "name": "中国大陆",
+      "count": 2
+    }
+  ],
+  "director_stats": [
+    {
+      "name": "宫崎骏",
+      "count": 6
+    },
+    {
+      "name": "克里斯托弗·诺兰",
+      "count": 4
+    },
+    {
+      "name": "刘镇伟",
+      "count": 3
+    },
+    {
+      "name": "彼得·杰克逊",
+      "count": 3
+    },
+    {
+      "name": "詹姆斯·卡梅隆",
+      "count": 2
+    },
+    {
+      "name": "李力持",
+      "count": 2
+    },
+    {
+      "name": "李安",
+      "count": 2
+    },
+    {
+      "name": "朱塞佩·托纳多雷",
+      "count": 2
+    },
+    {
+      "name": "雅克·贝汉",
+      "count": 2
+    },
+    {
+      "name": "雅克·克鲁奥德",
+      "count": 2
+    }
+  ],
+  "actor_stats": [
+    {
+      "name": "张国荣",
+      "count": 6
+    },
+    {
+      "name": "雨果·维文",
+      "count": 6
+    },
+    {
+      "name": "周星驰",
+      "count": 5
+    },
+    {
+      "name": "吴孟达",
+      "count": 4
+    },
+    {
+      "name": "加里·奥德曼",
+      "count": 4
+    },
+    {
+      "name": "鲍伯·伯根",
+      "count": 4
+    },
+    {
+      "name": "雪莉·琳恩",
+      "count": 4
+    },
+    {
+      "name": "雅克·贝汉",
+      "count": 4
+    },
+    {
+      "name": "张曼玉",
+      "count": 4
+    },
+    {
+      "name": "梁朝伟",
+      "count": 4
+    }
+  ],
+  "yearly_trend": [
+    {
+      "year": 1939,
+      "count": 1,
+      "avg_score": 9.5
+    },
+    {
+      "year": 1940,
+      "count": 1,
+      "avg_score": 9.5
+    },
+    {
+      "year": 1953,
+      "count": 1,
+      "avg_score": 9.5
+    },
+    {
+      "year": 1954,
+      "count": 1,
+      "avg_score": 8.8
+    },
+    {
+      "year": 1957,
+      "count": 1,
+      "avg_score": 8.9
+    },
+    {
+      "year": 1965,
+      "count": 2,
+      "avg_score": 9.0
+    },
+    {
+      "year": 1966,
+      "count": 1,
+      "avg_score": 9.1
+    },
+    {
+      "year": 1974,
+      "count": 1,
+      "avg_score": 9.0
+    },
+    {
+      "year": 1987,
+      "count": 2,
+      "avg_score": 8.85
+    },
+    {
+      "year": 1988,
+      "count": 1,
+      "avg_score": 9.0
+    },
+    {
+      "year": 1990,
+      "count": 1,
+      "avg_score": 9.0
+    },
+    {
+      "year": 1992,
+      "count": 2,
+      "avg_score": 8.95
+    },
+    {
+      "year": 1993,
+      "count": 5,
+      "avg_score": 9.26
+    },
+    {
+      "year": 1994,
+      "count": 3,
+      "avg_score": 9.33
+    },
+    {
+      "year": 1995,
+      "count": 2,
+      "avg_score": 8.95
+    },
+    {
+      "year": 1997,
+      "count": 1,
+      "avg_score": 9.0
+    },
+    {
+      "year": 1998,
+      "count": 3,
+      "avg_score": 9.1
+    },
+    {
+      "year": 1999,
+      "count": 2,
+      "avg_score": 9.2
+    },
+    {
+      "year": 2000,
+      "count": 3,
+      "avg_score": 8.87
+    },
+    {
+      "year": 2001,
+      "count": 2,
+      "avg_score": 8.95
+    },
+    {
+      "year": 2002,
+      "count": 4,
+      "avg_score": 9.0
+    },
+    {
+      "year": 2003,
+      "count": 4,
+      "avg_score": 8.95
+    },
+    {
+      "year": 2004,
+      "count": 3,
+      "avg_score": 8.93
+    },
+    {
+      "year": 2005,
+      "count": 2,
+      "avg_score": 8.85
+    },
+    {
+      "year": 2006,
+      "count": 2,
+      "avg_score": 8.8
+    },
+    {
+      "year": 2008,
+      "count": 5,
+      "avg_score": 8.92
+    },
+    {
+      "year": 2009,
+      "count": 3,
+      "avg_score": 8.83
+    },
+    {
+      "year": 2010,
+      "count": 6,
+      "avg_score": 8.83
+    },
+    {
+      "year": 2011,
+      "count": 9,
+      "avg_score": 8.92
+    },
+    {
+      "year": 2012,
+      "count": 5,
+      "avg_score": 8.88
+    },
+    {
+      "year": 2013,
+      "count": 6,
+      "avg_score": 8.82
+    },
+    {
+      "year": 2014,
+      "count": 2,
+      "avg_score": 8.9
+    },
+    {
+      "year": 2015,
+      "count": 3,
+      "avg_score": 8.83
+    },
+    {
+      "year": 2017,
+      "count": 1,
+      "avg_score": 8.8
+    },
+    {
+      "year": 2018,
+      "count": 2,
+      "avg_score": 9.1
+    },
+    {
+      "year": 2019,
+      "count": 2,
+      "avg_score": 9.1
+    },
+    {
+      "year": 2020,
+      "count": 1,
+      "avg_score": 9.1
+    }
+  ],
+  "top_films": [
+    {
+      "id": 1,
+      "title": "霸王别姬",
+      "score": 9.5,
+      "year": 1993,
+      "region": "中国内地、中国香港"
+    },
+    {
+      "id": 2,
+      "title": "这个杀手不太冷",
+      "score": 9.5,
+      "year": 1994,
+      "region": "法国"
+    },
+    {
+      "id": 3,
+      "title": "肖申克的救赎",
+      "score": 9.5,
+      "year": 1994,
+      "region": "美国"
+    },
+    {
+      "id": 4,
+      "title": "泰坦尼克号",
+      "score": 9.5,
+      "year": 1998,
+      "region": "美国"
+    },
+    {
+      "id": 5,
+      "title": "罗马假日",
+      "score": 9.5,
+      "year": 1953,
+      "region": "美国"
+    },
+    {
+      "id": 6,
+      "title": "唐伯虎点秋香",
+      "score": 9.5,
+      "year": 1993,
+      "region": "中国香港"
+    },
+    {
+      "id": 7,
+      "title": "乱世佳人",
+      "score": 9.5,
+      "year": 1939,
+      "region": "美国"
+    },
+    {
+      "id": 8,
+      "title": "喜剧之王",
+      "score": 9.5,
+      "year": 1999,
+      "region": "中国香港"
+    },
+    {
+      "id": 99,
+      "title": "辛德勒的名单",
+      "score": 9.5,
+      "year": 1993,
+      "region": "美国"
+    },
+    {
+      "id": 100,
+      "title": "魂断蓝桥",
+      "score": 9.5,
+      "year": 1940,
+      "region": "美国"
+    }
+  ],
+  "scatter": [
+    {
+      "title": "霸王别姬",
+      "duration": 171,
+      "score": 9.5
+    },
+    {
+      "title": "这个杀手不太冷",
+      "duration": 110,
+      "score": 9.5
+    },
+    {
+      "title": "肖申克的救赎",
+      "duration": 142,
+      "score": 9.5
+    },
+    {
+      "title": "泰坦尼克号",
+      "duration": 194,
+      "score": 9.5
+    },
+    {
+      "title": "罗马假日",
+      "duration": 118,
+      "score": 9.5
+    },
+    {
+      "title": "唐伯虎点秋香",
+      "duration": 102,
+      "score": 9.5
+    },
+    {
+      "title": "乱世佳人",
+      "duration": 238,
+      "score": 9.5
+    },
+    {
+      "title": "喜剧之王",
+      "duration": 85,
+      "score": 9.5
+    },
+    {
+      "title": "楚门的世界",
+      "duration": 103,
+      "score": 9.0
+    },
+    {
+      "title": "狮子王",
+      "duration": 89,
+      "score": 9.0
+    },
+    {
+      "title": "V字仇杀队",
+      "duration": 132,
+      "score": 8.9
+    },
+    {
+      "title": "少年派的奇幻漂流",
+      "duration": 127,
+      "score": 8.9
+    },
+    {
+      "title": "美丽心灵",
+      "duration": 135,
+      "score": 8.8
+    },
+    {
+      "title": "初恋这件小事",
+      "duration": 118,
+      "score": 8.9
+    },
+    {
+      "title": "借东西的小人阿莉埃蒂",
+      "duration": 94,
+      "score": 8.8
+    },
+    {
+      "title": "一一",
+      "duration": 173,
+      "score": 8.8
+    },
+    {
+      "title": "美丽人生",
+      "duration": 116,
+      "score": 9.1
+    },
+    {
+      "title": "海上钢琴师",
+      "duration": 126,
+      "score": 9.1
+    },
+    {
+      "title": "千与千寻",
+      "duration": 125,
+      "score": 9.1
+    },
+    {
+      "title": "迁徙的鸟",
+      "duration": 98,
+      "score": 9.1
+    },
+    {
+      "title": "黄金三镖客",
+      "duration": 161,
+      "score": 9.1
+    },
+    {
+      "title": "海洋",
+      "duration": 104,
+      "score": 9.1
+    },
+    {
+      "title": "我爱你",
+      "duration": 118,
+      "score": 9.1
+    },
+    {
+      "title": "阿飞正传",
+      "duration": 94,
+      "score": 9.1
+    },
+    {
+      "title": "爱·回家",
+      "duration": 80,
+      "score": 9.1
+    },
+    {
+      "title": "龙猫",
+      "duration": 86,
+      "score": 9.1
+    },
+    {
+      "title": "七武士",
+      "duration": 207,
+      "score": 8.8
+    },
+    {
+      "title": "美国往事",
+      "duration": 229,
+      "score": 8.8
+    },
+    {
+      "title": "完美的世界",
+      "duration": 138,
+      "score": 8.8
+    },
+    {
+      "title": "上帝之城",
+      "duration": 130,
+      "score": 8.8
+    },
+    {
+      "title": "辩护人",
+      "duration": 127,
+      "score": 8.8
+    },
+    {
+      "title": "忠犬八公物语",
+      "duration": 107,
+      "score": 8.8
+    },
+    {
+      "title": "海豚湾",
+      "duration": 92,
+      "score": 8.8
+    },
+    {
+      "title": "英雄本色",
+      "duration": 95,
+      "score": 8.8
+    },
+    {
+      "title": "恐怖直播",
+      "duration": 97,
+      "score": 8.8
+    },
+    {
+      "title": "7号房的礼物",
+      "duration": 127,
+      "score": 8.8
+    },
+    {
+      "title": "窃听风暴",
+      "duration": 137,
+      "score": 8.8
+    },
+    {
+      "title": "时空恋旅人",
+      "duration": 123,
+      "score": 8.8
+    },
+    {
+      "title": "穿条纹睡衣的男孩",
+      "duration": 94,
+      "score": 8.8
+    },
+    {
+      "title": "教父",
+      "duration": 175,
+      "score": 8.8
+    },
+    {
+      "title": "萤火之森",
+      "duration": 45,
+      "score": 8.8
+    },
+    {
+      "title": "素媛",
+      "duration": 123,
+      "score": 8.8
+    },
+    {
+      "title": "小鞋子",
+      "duration": 89,
+      "score": 8.8
+    },
+    {
+      "title": "熔炉",
+      "duration": 125,
+      "score": 8.8
+    },
+    {
+      "title": "大话西游之大圣娶亲",
+      "duration": 110,
+      "score": 8.9
+    },
+    {
+      "title": "新龙门客栈",
+      "duration": 88,
+      "score": 8.9
+    },
+    {
+      "title": "触不可及",
+      "duration": 112,
+      "score": 8.9
+    },
+    {
+      "title": "钢琴家",
+      "duration": 150,
+      "score": 8.9
+    },
+    {
+      "title": "本杰明·巴顿奇事",
+      "duration": 166,
+      "score": 8.9
+    },
+    {
+      "title": "倩女幽魂",
+      "duration": 98,
+      "score": 8.9
+    },
+    {
+      "title": "哈利·波特与死亡圣器（下）",
+      "duration": 130,
+      "score": 8.9
+    },
+    {
+      "title": "甜蜜蜜",
+      "duration": 118,
+      "score": 8.9
+    },
+    {
+      "title": "蝙蝠侠：黑暗骑士崛起",
+      "duration": 165,
+      "score": 8.9
+    },
+    {
+      "title": "鬼子来了",
+      "duration": 139,
+      "score": 8.8
+    },
+    {
+      "title": "无敌破坏王",
+      "duration": 101,
+      "score": 8.8
+    },
+    {
+      "title": "致命魔术",
+      "duration": 130,
+      "score": 8.8
+    },
+    {
+      "title": "神偷奶爸",
+      "duration": 95,
+      "score": 8.8
+    },
+    {
+      "title": "断背山",
+      "duration": 134,
+      "score": 8.8
+    },
+    {
+      "title": "怦然心动",
+      "duration": 90,
+      "score": 8.8
+    },
+    {
+      "title": "驯龙高手",
+      "duration": 98,
+      "score": 8.8
+    },
+    {
+      "title": "飞屋环游记",
+      "duration": 96,
+      "score": 8.8
+    },
+    {
+      "title": "黑客帝国3：矩阵革命",
+      "duration": 129,
+      "score": 8.8
+    },
+    {
+      "title": "速度与激情5",
+      "duration": 130,
+      "score": 8.9
+    },
+    {
+      "title": "勇敢的心",
+      "duration": 177,
+      "score": 8.9
+    },
+    {
+      "title": "三傻大闹宝莱坞",
+      "duration": 171,
+      "score": 8.9
+    },
+    {
+      "title": "闻香识女人",
+      "duration": 157,
+      "score": 8.9
+    },
+    {
+      "title": "末代皇帝",
+      "duration": 163,
+      "score": 8.9
+    },
+    {
+      "title": "风之谷",
+      "duration": 117,
+      "score": 8.9
+    },
+    {
+      "title": "大话西游之月光宝盒",
+      "duration": 87,
+      "score": 8.9
+    },
+    {
+      "title": "放牛班的春天",
+      "duration": 97,
+      "score": 8.9
+    },
+    {
+      "title": "当幸福来敲门",
+      "duration": 117,
+      "score": 8.9
+    },
+    {
+      "title": "幽灵公主",
+      "duration": 134,
+      "score": 8.9
+    },
+    {
+      "title": "十二怒汉",
+      "duration": 96,
+      "score": 8.9
+    },
+    {
+      "title": "搏击俱乐部",
+      "duration": 139,
+      "score": 8.9
+    },
+    {
+      "title": "疯狂原始人",
+      "duration": 98,
+      "score": 8.9
+    },
+    {
+      "title": "阿凡达",
+      "duration": 162,
+      "score": 8.9
+    },
+    {
+      "title": "哈尔的移动城堡",
+      "duration": 119,
+      "score": 8.9
+    },
+    {
+      "title": "盗梦空间",
+      "duration": 148,
+      "score": 8.9
+    },
+    {
+      "title": "忠犬八公的故事",
+      "duration": 93,
+      "score": 8.9
+    },
+    {
+      "title": "拯救大兵瑞恩",
+      "duration": 169,
+      "score": 8.9
+    },
+    {
+      "title": "活着",
+      "duration": 132,
+      "score": 9.0
+    },
+    {
+      "title": "机器人总动员",
+      "duration": 98,
+      "score": 9.0
+    },
+    {
+      "title": "天堂电影院",
+      "duration": 155,
+      "score": 9.0
+    },
+    {
+      "title": "指环王2：双塔奇兵",
+      "duration": 179,
+      "score": 9.0
+    },
+    {
+      "title": "指环王1：护戒使者",
+      "duration": 178,
+      "score": 9.0
+    },
+    {
+      "title": "射雕英雄传之东成西就",
+      "duration": 113,
+      "score": 9.0
+    },
+    {
+      "title": "蝙蝠侠：黑暗骑士",
+      "duration": 152,
+      "score": 9.0
+    },
+    {
+      "title": "无间道",
+      "duration": 101,
+      "score": 9.0
+    },
+    {
+      "title": "教父2",
+      "duration": 202,
+      "score": 9.0
+    },
+    {
+      "title": "加勒比海盗",
+      "duration": 143,
+      "score": 9.0
+    },
+    {
+      "title": "哈利·波特与魔法石",
+      "duration": 152,
+      "score": 9.0
+    },
+    {
+      "title": "指环王3：王者无敌",
+      "duration": 201,
+      "score": 9.0
+    },
+    {
+      "title": "黑客帝国",
+      "duration": 136,
+      "score": 9.0
+    },
+    {
+      "title": "剪刀手爱德华",
+      "duration": 105,
+      "score": 9.0
+    },
+    {
+      "title": "春光乍泄",
+      "duration": 96,
+      "score": 9.0
+    },
+    {
+      "title": "大闹天宫",
+      "duration": 114,
+      "score": 9.0
+    },
+    {
+      "title": "天空之城",
+      "duration": 125,
+      "score": 9.0
+    },
+    {
+      "title": "音乐之声",
+      "duration": 174,
+      "score": 9.0
+    },
+    {
+      "title": "辛德勒的名单",
+      "duration": 195,
+      "score": 9.5
+    },
+    {
+      "title": "魂断蓝桥",
+      "duration": 108,
+      "score": 9.5
+    }
+  ]
+}
