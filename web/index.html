@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>影视数据洞察 · 作品数据看板</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="brand" href="/">
+          <span class="logo">影</span>
+          <span class="brand-text">
+            影视数据洞察
+            <small>FILM DATA INSIGHT</small>
+          </span>
+        </a>
+        <nav class="nav">
+          <a class="active" href="/">看板</a>
+          <a href="/docs" target="_blank" rel="noopener">API 文档</a>
+        </nav>
+        <div class="source">
+          数据源：Scrape Center · <span id="source-count">--</span> 部作品
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="hero">
+        <div class="hero-text">
+          <h1>影视作品数据看板</h1>
+          <p>
+            requests + BeautifulSoup 采集公开页面，SQLite 入库，pandas 聚合，FastAPI 提供接口。
+            以下图表全部来自实时接口 <code>/api/v1/stats</code>。
+          </p>
+        </div>
+        <div class="kpis" id="kpis"></div>
+      </section>
+
+      <section class="panel filters">
+        <label class="field search">
+          <span>关键词</span>
+          <input id="search" type="search" placeholder="片名 / 英文名 / 剧情简介" maxlength="50" />
+        </label>
+        <label class="field">
+          <span>类型</span>
+          <select id="category">
+            <option value="">全部类型</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>地区</span>
+          <select id="region">
+            <option value="">全部地区</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>评分</span>
+          <select id="min-score">
+            <option value="">全部评分</option>
+            <option value="9">9 分以上</option>
+            <option value="8">8 分以上</option>
+            <option value="7">7 分以上</option>
+          </select>
+        </label>
+        <button id="reset" class="btn secondary" type="button">重置</button>
+      </section>
+
+      <p class="error" id="error" hidden></p>
+
+      <section class="chart-grid">
+        <article class="panel">
+          <div class="panel-head">
+            <h2>评分分布</h2>
+            <span class="muted">按 1 分档统计</span>
+          </div>
+          <div class="chart" id="chart-score"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-head">
+            <h2>类型排行</h2>
+            <span class="muted">作品数与平均分</span>
+          </div>
+          <div class="chart" id="chart-category"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-head">
+            <h2>年代分布</h2>
+            <span class="muted">按上映年代</span>
+          </div>
+          <div class="chart" id="chart-decade"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-head">
+            <h2>地区构成</h2>
+            <span class="muted">Top 8 地区</span>
+          </div>
+          <div class="chart" id="chart-region"></div>
+        </article>
+        <article class="panel wide">
+          <div class="panel-head">
+            <h2>年度趋势</h2>
+            <span class="muted">作品数与平均分</span>
+          </div>
+          <div class="chart" id="chart-trend"></div>
+        </article>
+        <article class="panel wide">
+          <div class="panel-head">
+            <h2>片长与评分</h2>
+            <span class="muted">每个点是一部作品</span>
+          </div>
+          <div class="chart" id="chart-scatter"></div>
+        </article>
+      </section>
+
+      <section class="chart-grid people">
+        <article class="panel">
+          <div class="panel-head">
+            <h2>演员 Top 10</h2>
+            <span class="muted">按作品数</span>
+          </div>
+          <div class="chart tall" id="chart-actors"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-head">
+            <h2>导演 Top 10</h2>
+            <span class="muted">按作品数</span>
+          </div>
+          <div class="chart tall" id="chart-directors"></div>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>作品列表</h2>
+          <span class="muted" id="list-summary">加载中…</span>
+        </div>
+        <div class="table-wrap">
+          <table class="table" id="film-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>作品</th>
+                <th>类型</th>
+                <th>地区</th>
+                <th>上映</th>
+                <th>片长</th>
+                <th>评分</th>
+              </tr>
+            </thead>
+            <tbody id="film-body">
+              <tr>
+                <td colspan="7" class="empty">加载中…</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="pager" id="pager"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <p>
+          数据仅用于《Internet应用开发》课程作业演示 · 采集遵守站点 robots 与频率限制 ·
+          技术栈：requests / BeautifulSoup / SQLite / pandas / FastAPI / ECharts
+        </p>
+      </div>
+    </footer>
+
+    <script src="/static/vendor/echarts.min.js"></script>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
