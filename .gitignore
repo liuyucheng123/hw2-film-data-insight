@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 数据库与缓存（由脚本生成）
+data/*.db
+data/cache/
+
+# 分析输出（保留 data/analysis/*.json 作为演示产物，可按需调整）
+data/analysis/
+
+# 测试与工具
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 环境变量
+.env
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
