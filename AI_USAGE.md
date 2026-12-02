@@ -38,7 +38,7 @@
 | `web/index.html`、`web/app.js`、`web/styles.css` | ECharts 看板与筛选列表 | 给出 7 类图表与指标卡需求，要求本地 vendor、无 CDN 依赖 | 修改后采用 |
 | `app/cli.py` | 命令行 collect/analyze/export-snapshot/serve | 要求一条命令完成演示链路 | 修改后采用 |
 | `tests/*` | 请求层、解析、入库、统计、API 测试 | 要求解析用真实 fixture、API 用临时库，测试不联网 | 修改后采用 |
-| `README.md`、`AI_USAGE.md`、`docs/答辩要点.md` | 文档初稿 | 按课程作业说明的结构组织（需求分析/方案设计/运行说明） | 修改后采用 |
+| `README.md`、`AI_USAGE.md` | 文档初稿 | 按课程作业说明的结构组织（需求分析/方案设计/运行说明） | 修改后采用 |
 
 ## 五、可解释性确认
 

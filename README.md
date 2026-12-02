@@ -163,7 +163,7 @@ hw2-film-data-insight/
 │  └─ films.db               # SQLite（不入库，由采集生成）
 ├─ tests/                    # pytest：请求层、解析、入库、统计、API
 ├─ web/                      # 看板：index.html / styles.css / app.js / vendor
-├─ docs/答辩要点.md
+├─ docs/screenshots/         # 看板截图
 ├─ AI_USAGE.md
 ├─ requirements.txt
 ├─ requirements-dev.txt
@@ -301,7 +301,7 @@ pytest
 
 ## 九、AI 使用声明
 
-本项目在开发过程中使用了 AI 编程工具辅助，具体工具、用途、采用程度见 [`AI_USAGE.md`](./AI_USAGE.md)。所有提交代码均已阅读、运行验证，并准备了 [`docs/答辩要点.md`](./docs/答辩要点.md) 以应对课程抽查答辩。
+本项目在开发过程中使用了 AI 编程工具辅助，具体工具、用途、采用程度见 [`AI_USAGE.md`](./AI_USAGE.md)。所有提交代码均已阅读、运行验证。
 
 ---
 
