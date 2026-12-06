@@ -29,13 +29,13 @@
 | 对应模块/文件 | 用途（解决了什么问题） | 提示词或交互要点 | 采用程度 |
 | --- | --- | --- | --- |
 | `app/config.py`、`requirements*.txt`、`pyproject.toml` | 项目结构与采集参数 | 指定 Python 3.14 + FastAPI + SQLAlchemy + pandas，参数集中且可替换 | 修改后采用 |
-| `app/crawler/fetcher.py` | 请求层：限速、重试、缓存、编码 | 要求 1 次/秒、退避重试、URL 哈希缓存，并说明中文乱码原因 | 修改后采用 |
+| `app/crawler/fetcher.py` | 请求层：限速、重试、缓存、编码 | 要求 1 次/秒、退避重试、URL 哈希缓存，并说明中文乱码原因 | 直接采用 |
 | `app/crawler/parsers.py` | 列表页与详情页解析 | 提供真实页面结构，要求字段缺失时容错、列表与详情复用 | 修改后采用 |
-| `app/models.py`、`app/db.py`、`app/crawler/store.py` | SQLite 模型与幂等入库 | 要求以站点 id 为主键、重复采集只更新、批次记录留痕 | 修改后采用 |
+| `app/models.py`、`app/db.py`、`app/crawler/store.py` | SQLite 模型与幂等入库 | 要求以站点 id 为主键、重复采集只更新、批次记录留痕 | 直接采用 |
 | `app/crawler/pipeline.py` | 采集编排、失败退化、离线快照 | 要求详情失败不中断整批、离线模式可完整演示 | 修改后采用 |
-| `app/analysis/stats.py` | pandas 清洗与七类统计 | 给出统计口径（分档、explode、年代、趋势、散点），要求空数据固定结构 | 修改后采用 |
-| `app/api/*`、`app/main.py` | FastAPI 路由、响应模型、静态看板挂载 | 要求筛选分页、404、/docs、依赖注入便于测试 | 修改后采用 |
-| `web/index.html`、`web/app.js`、`web/styles.css` | ECharts 看板与筛选列表 | 给出 7 类图表与指标卡需求，要求本地 vendor、无 CDN 依赖 | 修改后采用 |
+| `app/analysis/stats.py` | pandas 清洗与七类统计 | 给出统计口径（分档、explode、年代、趋势、散点），要求空数据固定结构 | 直接采用 |
+| `app/api/*`、`app/main.py` | FastAPI 路由、响应模型、静态看板挂载 | 要求筛选分页、404、/docs、依赖注入便于测试 | 直接采用 |
+| `web/index.html`、`web/app.js`、`web/styles.css` | ECharts 看板与筛选列表 | 给出 7 类图表与指标卡需求，要求本地 vendor、无 CDN 依赖 | 直接采用 |
 | `app/cli.py` | 命令行 collect/analyze/export-snapshot/serve | 要求一条命令完成演示链路 | 修改后采用 |
 | `tests/*` | 请求层、解析、入库、统计、API 测试 | 要求解析用真实 fixture、API 用临时库，测试不联网 | 修改后采用 |
 | `README.md`、`AI_USAGE.md` | 文档初稿 | 按课程作业说明的结构组织（需求分析/方案设计/运行说明） | 修改后采用 |
