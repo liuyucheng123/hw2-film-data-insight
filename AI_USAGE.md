@@ -29,7 +29,7 @@
 | 对应模块/文件 | 用途（解决了什么问题） | 提示词或交互要点 | 采用程度 |
 | --- | --- | --- | --- |
 | `app/config.py`、`requirements*.txt`、`pyproject.toml` | 项目结构与采集参数 | 指定 Python 3.14 + FastAPI + SQLAlchemy + pandas，参数集中且可替换 | 修改后采用 |
-| `app/crawler/fetcher.py` | 请求层：限速、重试、缓存、编码 | 要求 1 次/秒、退避重试、URL 哈希缓存，并说明中文乱码原因 | 直接采用 |
+| `app/crawler/fetcher.py` | 请求层：限速、重试、缓存、编码 | 要求 1 次/秒、退避重试、URL 哈希缓存，并说明中文乱码原因 | 修改后采用 |
 | `app/crawler/parsers.py` | 列表页与详情页解析 | 提供真实页面结构，要求字段缺失时容错、列表与详情复用 | 修改后采用 |
 | `app/models.py`、`app/db.py`、`app/crawler/store.py` | SQLite 模型与幂等入库 | 要求以站点 id 为主键、重复采集只更新、批次记录留痕 | 直接采用 |
 | `app/crawler/pipeline.py` | 采集编排、失败退化、离线快照 | 要求详情失败不中断整批、离线模式可完整演示 | 修改后采用 |
